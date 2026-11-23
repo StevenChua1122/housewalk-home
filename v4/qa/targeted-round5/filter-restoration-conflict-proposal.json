@@ -1,0 +1,37 @@
+{
+  "status": "OWNER_DECISION_REQUIRED",
+  "currentFilterCenter": [
+    3.74,
+    6.837
+  ],
+  "proposedFilterCenter": [
+    3.58,
+    6.6
+  ],
+  "filterBaseDiameter": 0.11,
+  "restoredBasinCenter": [
+    3.92,
+    6.67
+  ],
+  "restoredTapAnchor": [
+    3.95,
+    0.94,
+    6.9
+  ],
+  "basinOuterBoundsXZ": [
+    3.645,
+    4.195,
+    6.455,
+    6.885
+  ],
+  "mainWindowFrameFront": 6.895,
+  "proposedSideGap": 0.01,
+  "proposedClothGap": 0.035,
+  "note": "Do not apply this relocation without owner approval; exact mockup composition still differs. Plan uses source profile envelopes; exported mesh proof follows.",
+  "proposedOutlet": "Existing curve turned toward bowl; only filter hose rerouted. Proposal only.",
+  "remainingDifferences": [
+    "Partly occludes one approved blue mug",
+    "Filter depth differs from final mockup",
+    "Retained crock/soap support and restored tap/frame contact remain unresolved"
+  ]
+}

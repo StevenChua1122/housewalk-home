@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "states": 2,
+  "rooms": 2,
+  "files": 4,
+  "bytes": 339884,
+  "sourceFilesVerified": 39,
+  "maxHDRTextureStorageBytes": 2752512,
+  "note": "Actual runtime geometry/lighting baked as GGX specular illumination; never used as a room background. Mobile uses fewer foliage leaves; probes retain the desktop source."
+}

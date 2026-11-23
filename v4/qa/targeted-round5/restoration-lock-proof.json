@@ -1,0 +1,49 @@
+{
+  "result": "PASS",
+  "checks": [
+    "UNCHANGED v4/layout.js",
+    "UNCHANGED v4/window-alcove.js",
+    "UNCHANGED v4/toilet-model.js",
+    "UNCHANGED v4/bedroom-rug.js",
+    "UNCHANGED v4/tests/capture-owner-final.cjs",
+    "UNCHANGED v4/assets/models/bedroom-soft.glb",
+    "UNCHANGED v4/assets/models/bathroom-door-mop.glb",
+    "UNCHANGED v4/assets/models/sofa-refined.glb",
+    "UNCHANGED v4/assets/models/curtains-refined.glb",
+    "UNCHANGED v4/assets/models/hallway-refined.glb",
+    "MATCH d90ed73 function box(",
+    "MATCH d90ed73 function basin()",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d // Locked 04 RIGHT view",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d box(5.95,1.68,6.24",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d def niche_products():",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d def plush():",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d def console_details():",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d // Source-plan shell",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d // Entrance construction",
+    "MATCH f2b838dde3e317fa408eb86654330c10d7ad3e9d // Door transforms",
+    "Existing tap shape/contact base preserved; only original Z placement restored",
+    "Original small slipper geometry/materials retained; owner-approved placement/rotation only",
+    "Bathroom pre-Round 4 brushed metal/textile/environment response"
+  ],
+  "foliage": [
+    {
+      "mobile": false,
+      "leaves": 16,
+      "sourceTrianglesBefore": 256,
+      "sourceTrianglesAfter": 194,
+      "removedInstancedTriangles": 40176,
+      "positionsUVsNormals": "BIT_IDENTICAL",
+      "allRetainedFaces": "IDENTICAL"
+    },
+    {
+      "mobile": true,
+      "leaves": 8,
+      "sourceTrianglesBefore": 128,
+      "sourceTrianglesAfter": 98,
+      "removedInstancedTriangles": 19440,
+      "positionsUVsNormals": "BIT_IDENTICAL",
+      "allRetainedFaces": "IDENTICAL"
+    }
+  ],
+  "note": "Restoration and lock proof, not visual acceptance."
+}

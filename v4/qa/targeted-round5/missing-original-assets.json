@@ -1,0 +1,37 @@
+{
+  "status": "REFERENCE_PHOTOGRAPHS_RECEIVED_SOURCE_ARTWORK_UNRESOLVED",
+  "searched": [
+    "Complete supplied 2026-11-15 reference ZIP and extracted contents",
+    "Project worktrees and private workspace image/archive inventory",
+    "Prior private comparison and screenshot archives",
+    "Round 3 and Round 4 local authoring/review assets"
+  ],
+  "missing": [
+    {
+      "intendedAsset": "Console family-collage insert",
+      "needed": "Clean original digital collage artwork or a complete flat glare-free scan; owner-designated dense collage reference is available but not an exact clean export. The separate grid collage in IMG_9855 is a different composition and partly occluded.",
+      "action": "No crop or substituted collage applied."
+    },
+    {
+      "intendedAsset": "White hallway shelf-frame insert",
+      "needed": "Clean original image/graphic for that specific frame. Bedroom context is not authorization to change the bedroom or automatically reuse its collage in the hallway shelf frame. IMG_9855 framed shelf graphic is partially obscured and oblique.",
+      "action": "No invented or approximate insert applied."
+    }
+  ],
+  "action": "Private references inspected. Exact intended source artwork remains unresolved; ask owner for original private image paths/links or complete flat glare-free scans before making inserts.",
+  "privacy": "References and private comparison sheets remain outside the repository. No personal photograph has been added.",
+  "receivedPrivateReferences": [
+    {
+      "file": "IMG_1352EE58-2340-4D5F-91F7-7FF964A5E2A3.jpeg",
+      "observation": "Complete dense collage photographed in its frame; perspective and glass reflections remain. Owner identifies it as console reference. Not a clean original artwork export."
+    },
+    {
+      "file": "IMG_9885.jpeg",
+      "observation": "Bedroom context shows the same dense collage. Reference only; bedroom construction remains untouched."
+    },
+    {
+      "file": "IMG_9855.jpeg",
+      "observation": "White shelving with a framed graphic/poster and a separate larger grid collage. Parts are obscured by objects; missing pixels cannot be faithfully recovered."
+    }
+  ]
+}

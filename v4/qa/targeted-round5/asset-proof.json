@@ -1,0 +1,93 @@
+{
+  "base": "563ad42dfe3fc78a98f1926ebf743f706bc5d26d",
+  "frozen": "PASS",
+  "frozenFiles": [
+    "v4/layout.js",
+    "v4/window-alcove.js",
+    "v4/bedroom-rug.js",
+    "v4/assets/models/bedroom-soft.glb",
+    "v4/assets/models/bathroom-door-mop.glb",
+    "v4/tests/capture-owner-final.cjs"
+  ],
+  "architecture": "PASS",
+  "accessoryBounds": {
+    "broom": {
+      "min": [
+        2.7920000553131104,
+        0.015195772051811218,
+        3.809999942779541
+      ],
+      "max": [
+        3.0749034881591797,
+        1.3913865089416504,
+        4.1353759765625
+      ]
+    },
+    "plush": {
+      "min": [
+        0.10559371840259796,
+        0.4796911538006704,
+        1.0485966222211605
+      ],
+      "max": [
+        0.7418565597701532,
+        1.3801440000534058,
+        2.7720724822623444
+      ]
+    },
+    "console": {
+      "min": [
+        2.5617000290806105,
+        0.17150000482797623,
+        0.5799999461089338
+      ],
+      "max": [
+        3.07152451652004,
+        2.35699311167941,
+        3.6776991859078407
+      ]
+    }
+  },
+  "assets": [
+    {
+      "file": "sofa-refined.glb",
+      "bytes": 769700,
+      "vertices": 15093,
+      "triangles": 26960,
+      "contacts": 15093,
+      "sha256": "41c0ec75c58dd00a346b07d49ea07edfe5dd85648b94f9f83874c7caa0ed9503"
+    },
+    {
+      "file": "curtains-refined.glb",
+      "bytes": 2278308,
+      "vertices": 38100,
+      "triangles": 74632,
+      "contacts": 38100,
+      "sha256": "a1208d18716909c31cbcac4c6e5574e7c070adf8b1b9a6a6b78a0ccfe0c31223"
+    },
+    {
+      "file": "kitchen-refined.glb",
+      "bytes": 3217928,
+      "vertices": 65713,
+      "triangles": 83428,
+      "contacts": 65713,
+      "sha256": "c7641b935ccd1ac39a69a2b464a3c2a94191252bc3e07342dce60ae655c7acb1"
+    },
+    {
+      "file": "hallway-refined.glb",
+      "bytes": 1864324,
+      "vertices": 38058,
+      "triangles": 44848,
+      "contacts": 38058,
+      "sha256": "e4620f3f6e5612a3cb4ddb5d6ba11a20aa54d11aca20519ab8963db50fedc137"
+    },
+    {
+      "file": "final-room-props.glb",
+      "bytes": 11900752,
+      "vertices": 210136,
+      "triangles": 339236,
+      "contacts": 210136,
+      "sha256": "03849e236c013579165aa96a9424ca55dd4f124a8d7361390e3a1582ceb80582"
+    }
+  ]
+}

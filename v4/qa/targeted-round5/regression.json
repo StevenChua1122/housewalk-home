@@ -1,0 +1,137 @@
+{
+  "controlsAndRecovery": "PASS",
+  "restorationAndLocks": "PASS",
+  "nicheAuthorizedGeometry": "PASS",
+  "slipperDoorSweep": "PASS sampled 241 poses",
+  "clothContact": "PASS",
+  "kitchenGeometryContacts": "FAIL: filter/crock/soap support and restored original tap/window-frame contact",
+  "visualFidelity": "PARTIAL overall; kitchen FAIL, frame inserts unresolved",
+  "ownerVisualApproval": false,
+  "physicalIPhone": "UNVERIFIED",
+  "captureCounts": {
+    "primaryDesktop": 5,
+    "touchSize": 5,
+    "nicheInspections": 2,
+    "otherInspections": 6
+  },
+  "interactiveCases": [
+    {
+      "renderer": "PBR",
+      "viewport": "desktop",
+      "passed": [
+        "map",
+        "day/night",
+        "7 safe tours",
+        "connected walk",
+        "alcove walking",
+        "counter collision",
+        "both doorway passages",
+        "bedroom aisle and AC-corner access",
+        "bathroom-to-shower access"
+      ],
+      "assets": {
+        "racks": [
+          {
+            "shelves": 6,
+            "width": 0.18,
+            "depth": 0.5,
+            "height": 1.22
+          },
+          {
+            "shelves": 6,
+            "width": 0.18,
+            "depth": 0.5,
+            "height": 1.22
+          }
+        ],
+        "oak": 2048,
+        "pbr": true
+      },
+      "errors": []
+    },
+    {
+      "renderer": "PBR",
+      "viewport": "mobile",
+      "passed": [
+        "map",
+        "day/night",
+        "7 safe tours",
+        "connected walk",
+        "alcove walking",
+        "counter collision",
+        "both doorway passages",
+        "bedroom aisle and AC-corner access",
+        "bathroom-to-shower access",
+        "touch joystick/look"
+      ],
+      "assets": {
+        "racks": [
+          {
+            "shelves": 6,
+            "width": 0.18,
+            "depth": 0.5,
+            "height": 1.22
+          },
+          {
+            "shelves": 6,
+            "width": 0.18,
+            "depth": 0.5,
+            "height": 1.22
+          }
+        ],
+        "oak": 2048,
+        "pbr": true
+      },
+      "errors": []
+    },
+    {
+      "renderer": "Canvas",
+      "viewport": "desktop",
+      "passed": [
+        "map",
+        "day/night",
+        "7 safe tours",
+        "connected walk",
+        "alcove walking",
+        "counter collision",
+        "both doorway passages",
+        "bedroom aisle and AC-corner access",
+        "bathroom-to-shower access"
+      ],
+      "errors": []
+    },
+    {
+      "renderer": "Canvas",
+      "viewport": "mobile",
+      "passed": [
+        "map",
+        "day/night",
+        "7 safe tours",
+        "connected walk",
+        "alcove walking",
+        "counter collision",
+        "both doorway passages",
+        "bedroom aisle and AC-corner access",
+        "bathroom-to-shower access",
+        "touch joystick/look"
+      ],
+      "errors": []
+    }
+  ],
+  "knownFailures": {
+    "filterUnsupportedSamples": 15,
+    "restoredTapFrameEdgeCrossings": 94,
+    "otherCountertopSupport": [
+      {
+        "object": "utensil crock",
+        "actualFootprintSamples": 65,
+        "unsupportedSamples": 27
+      },
+      {
+        "object": "green soap bottle",
+        "actualFootprintSamples": 49,
+        "unsupportedSamples": 49
+      }
+    ]
+  }
+}
