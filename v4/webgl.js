@@ -5,10 +5,10 @@ import {GLTFLoader} from './vendor/GLTFLoader.js';
 import {RoomEnvironment} from './vendor/RoomEnvironment.js';
 import {mergeGeometries} from './vendor/BufferGeometryUtils.js';
 import {interiorDetails} from './mesh-library.js';
-import {connectedRoomDetails} from './room-details.js?v=mockup-round4-20261116';
+import {connectedRoomDetails} from './room-details.js?v=targeted-round5-20261123';
 import {windowAlcove} from './window-alcove.js';
-import {refinedMaterials} from './refined-materials.js?v=mockup-round4-20261116';
-import {localReflections} from './local-reflections.js?v=round4';
+import {refinedMaterials} from './refined-materials.js?v=targeted-round5-20261123';
+import {localReflections} from './local-reflections.js?v=round5';
 const bridge=window.HousewalkBridge,L=window.HWLayout;
 const old=document.getElementById('view');
 let renderer;
@@ -173,7 +173,8 @@ if(renderer&&bridge&&L){
   for(let j=0;j<=4;j++)for(const u of [-1,0,1]){const q=j/4,w=Math.sin(q*Math.PI)*.19,p=center.clone().addScaledVector(axis,(q-.5)*.72).addScaledVector(side,u*w);p.y+=.06*Math.sin(q*Math.PI)*(1-u*u);lp.push(...p.toArray());lu.push((u+1)/2,q);}
   for(let j=0;j<4;j++)for(let i=0;i<2;i++){const n=base+j*3+i;li.push(n,n+3,n+4,n,n+4,n+1);}
  }
- const leafGeometry=new THREE.BufferGeometry();leafGeometry.setAttribute('position',new THREE.Float32BufferAttribute(lp,3));leafGeometry.setAttribute('uv',new THREE.Float32BufferAttribute(lu,2));leafGeometry.setIndex(li);leafGeometry.computeVertexNormals();foliage.side=THREE.DoubleSide;foliage.roughness=.86;
+ const leafGeometry=new THREE.BufferGeometry();leafGeometry.setAttribute('position',new THREE.Float32BufferAttribute(lp,3));leafGeometry.setAttribute('uv',new THREE.Float32BufferAttribute(lu,2));// Discard only collapsed tip triangles; retain every nonzero-area face.
+ const leafIndices=[];const va=new THREE.Vector3(),vb=new THREE.Vector3(),vc=new THREE.Vector3();for(let i=0;i<li.length;i+=3){va.fromBufferAttribute(leafGeometry.attributes.position,li[i]);vb.fromBufferAttribute(leafGeometry.attributes.position,li[i+1]);vc.fromBufferAttribute(leafGeometry.attributes.position,li[i+2]);if(vb.sub(va).cross(vc.sub(va)).lengthSq()>0)leafIndices.push(li[i],li[i+1],li[i+2]);}leafGeometry.setIndex(leafIndices);leafGeometry.computeVertexNormals();foliage.side=THREE.DoubleSide;foliage.roughness=.86;
  const core=new THREE.SphereGeometry(.67,8,6);for(const [geometry,shade]of [[leafGeometry,.95],[core,.71]])geometry.setAttribute('color',new THREE.Float32BufferAttribute(new Array(geometry.attributes.position.count*3).fill(shade),3));const treeGeometry=mergeGeometries([leafGeometry,core]);leafGeometry.dispose();core.dispose();foliage.vertexColors=true;
  const trees=new THREE.InstancedMesh(treeGeometry,foliage,54*12),tm=new THREE.Object3D();
  for(let i=0;i<54;i++){
@@ -231,7 +232,7 @@ scene.add(g);doorGroups.push(g);
  const windowBounces=[];for(const x of [2.22,4.10]){const l=new THREE.PointLight('#fff2db',4,4.6,2);l.position.set(x,1.65,.70);scene.add(l);windowBounces.push(l);}
  const fixturePower=fixtureLights.map(l=>l.intensity),roomPower=rooms.lights.map(l=>l.intensity);
  const heroLoader=new GLTFLoader();
- async function hero(file,kind){const gltf=await heroLoader.loadAsync('./assets/models/'+file+'?v=mockup-round4-20261116');const g=gltf.scene;
+ async function hero(file,kind){const gltf=await heroLoader.loadAsync('./assets/models/'+file+'?v=targeted-round5-20261123');const g=gltf.scene;
   if(kind==='sofa'){g.scale.set(.94,1,.90);g.position.z=.12;}
   else if(kind==='curtain'){g.scale.x=.944;g.position.x=.115;g.position.z=-.66;}
   g.traverse(o=>{if(!o.isMesh)return;o.castShadow=true;o.receiveShadow=true;const name=o.material?.name||'';
@@ -241,7 +242,7 @@ scene.add(g);doorGroups.push(g);
   });scene.add(g);window.HWScene.heroGroups[kind]=g;return g;
  }
  async function props(file,parent){
-  const {scene:g}=await heroLoader.loadAsync('./assets/models/'+file+'?v=mockup-round4-20261116');
+  const {scene:g}=await heroLoader.loadAsync('./assets/models/'+file+'?v=targeted-round5-20261123');
   refined.apply(g);
   parent.add(g);return g;
  }

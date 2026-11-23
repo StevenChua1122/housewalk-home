@@ -16,13 +16,6 @@
       "file": "day-kitchen.png"
     },
     {
-      "state": "day",
-      "room": "bathroom",
-      "width": 336,
-      "height": 256,
-      "file": "day-bathroom.png"
-    },
-    {
       "state": "night",
       "room": "living",
       "width": 336,
@@ -35,19 +28,12 @@
       "width": 336,
       "height": 256,
       "file": "night-kitchen.png"
-    },
-    {
-      "state": "night",
-      "room": "bathroom",
-      "width": 336,
-      "height": 256,
-      "file": "night-bathroom.png"
     }
   ],
   "inputs": {
-    "v4/webgl.js": "7c8dac9fe731384ceba2aa03337e56ac334fc638ec813f502cb2bdc4d810e810",
-    "v4/refined-materials.js": "cb8b0acba6ada181628cbfb67169833e74e97720b2e84d81ffc8874d2f4b201b",
-    "v4/room-details.js": "506f8ba581238b53eebec81eb6a4ed8973a404e4e7b09c0f8a538875e96073ab",
+    "v4/webgl.js": "f1485c85cb96ac81c3c85411c01ec5b08de25696f20e0c8864fbea8a442c6674",
+    "v4/refined-materials.js": "ff96dd5e021a302e08e6ea19647fd877b924e62d507be23ed1b245ae99e9da2c",
+    "v4/room-details.js": "f1b1ed3fd9be3cb91e4dff214ff114ea7512c405242abb0af64662a683349837",
     "v4/layout.js": "43fb791b6c91003bb050b6058be700b890cde3fb0c961f86bc62b93b3609bad7",
     "v4/assets/materials/cabinet-weave.jpg": "453be4efa389eb67e9ca669f9f0ffc5fbfe80bc260599ab2508dd03bb3ee11df",
     "v4/assets/materials/door-ash.jpg": "21bded7387c8ba00dcf0fcc1fd9b665a8a8d58db866f9d7b4d8ba13e23d1342a",
@@ -79,9 +65,9 @@
     "v4/assets/models/bedroom-soft.glb": "bd75071e752fc1d92e683ca74079e4564b89ac0b61bb473bd3dbf0795e32c58f",
     "v4/assets/models/curtains-draped.glb": "9843f74dfb76230243348791c30ff42dde67a1322c66144b672946582db1c07c",
     "v4/assets/models/curtains-refined.glb": "a1208d18716909c31cbcac4c6e5574e7c070adf8b1b9a6a6b78a0ccfe0c31223",
-    "v4/assets/models/final-room-props.glb": "66213596ff8f08bc3e7da597a2409a3702f592b27d9187f915c1907f87af1b01",
+    "v4/assets/models/final-room-props.glb": "03849e236c013579165aa96a9424ca55dd4f124a8d7361390e3a1582ceb80582",
     "v4/assets/models/hallway-refined.glb": "e4620f3f6e5612a3cb4ddb5d6ba11a20aa54d11aca20519ab8963db50fedc137",
-    "v4/assets/models/kitchen-refined.glb": "93849498ee6d5aed3fff76be4f80ca76262271f486facfb9781f35c33ec12f66",
+    "v4/assets/models/kitchen-refined.glb": "c7641b935ccd1ac39a69a2b464a3c2a94191252bc3e07342dce60ae655c7acb1",
     "v4/assets/models/sofa-refined.glb": "41c0ec75c58dd00a346b07d49ea07edfe5dd85648b94f9f83874c7caa0ed9503",
     "v4/assets/models/sofa-tailored.glb": "daae7bdd4d27c8740c300f6e14ecc9911fbc91ab5ee686c5eaa99e4f9bcfd0c8"
   },

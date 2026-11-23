@@ -4,7 +4,7 @@
 import * as THREE from './vendor/three.module.min.js';
 import {RoundedBoxGeometry} from './vendor/RoundedBoxGeometry.js';
 import {Reflector} from './vendor/Reflector.js';
-import {toiletModel} from './toilet-model.js?v=mockup-round4-20261116';
+import {toiletModel} from './toilet-model.js?v=targeted-round5-20261123';
 import {bedroomRug} from './bedroom-rug.js';
 
 export function connectedRoomDetails({scene,L,bridge,tex,wall,white,metal,black,taupe,cloth,shadowLights,glass}){
@@ -20,8 +20,7 @@ export function connectedRoomDetails({scene,L,bridge,tex,wall,white,metal,black,
  const bathChrome=new THREE.MeshPhysicalMaterial({color:'#d8dcdb',roughness:.20,metalness:.95,envMapIntensity:1.65});
  const wood=standard('#b8946d',.58);wood.map=tex('door-ash.jpg',true);
  const lightFace=new THREE.MeshStandardMaterial({color:'#fff7e6',emissive:'#ffe4bb',emissiveIntensity:.8,roughness:.6});
- function box(x,y,z,w,h,d,m=white,r=.006,name){const geo=r?new RoundedBoxGeometry(w,h,d,2,Math.min(r,w/3,h/3,d/3)):new THREE.BoxGeometry(w,h,d);if(m.map===tileMap){const shade=.985+.025*Math.sin(x*41.1+y*27.7+z*63.4),colors=new Float32Array(geo.attributes.position.count*3).fill(shade),uv=geo.attributes.uv;geo.setAttribute('color',new THREE.BufferAttribute(colors,3));m.vertexColors=true;for(let i=0;i<uv.count;i++){uv.setXY(i,uv.getX(i)+x*.371+y*.113,uv.getY(i)+z*.539+y*.217);}}
- const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);return put(o,name);}
+ function box(x,y,z,w,h,d,m=white,r=.006,name){const geo=r?new RoundedBoxGeometry(w,h,d,2,Math.min(r,w/3,h/3,d/3)):new THREE.BoxGeometry(w,h,d);const o=new THREE.Mesh(geo,m);o.position.set(x,y,z);return put(o,name);}
  function bar(a,b,r=.009,m=metal,segments=12){const v=new THREE.Vector3(...b).sub(new THREE.Vector3(...a));const o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,v.length(),segments),m);o.position.copy(new THREE.Vector3(...a).add(new THREE.Vector3(...b)).multiplyScalar(.5));o.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),v.normalize());return put(o);}
  function cylinder(x,y,z,r,h,m=metal){const o=new THREE.Mesh(new THREE.CylinderGeometry(r,r,h,32),m);o.position.set(x,y,z);return put(o);}
  function sphere(x,y,z,sx,sy,sz,m){const o=new THREE.Mesh(new THREE.SphereGeometry(1,28,18),m);o.position.set(x,y,z);o.scale.set(sx,sy,sz);return put(o);}
@@ -246,9 +245,6 @@ export function connectedRoomDetails({scene,L,bridge,tex,wall,white,metal,black,
  cylinder(4.35,2.586,4.98,.09,.020,white);cylinder(4.35,2.573,4.98,.067,.008,lightFace);
  function key(x,z,power,target,shadow,name){const l=new THREE.SpotLight('#ffe6cf',power,4.5,1.2,1,2);l.position.set(x,2.60,z);l.target.position.set(...target);scene.add(l,l.target);l.castShadow=shadow;if(shadow){l.shadow.mapSize.set(512,512);l.shadow.bias=-.0002;l.shadow.normalBias=.018;l.shadow.radius=4;l.shadow.blurSamples=8;shadowLights.push(l);}lights.push(l);l.name=name;return l;}
  key(4.36,1.55,13,[5.10,.45,2.40],true,'Bedroom ceiling key');key(5.0,3.66,3,[5.2,.3,3.0],false,'Bedroom south ceiling fill');const bathKey=key(5.55,5.66,7,[5.9,.3,5.8],true,'Bathroom ceiling key');bathKey.shadow.mapSize.set(1024,1024);bathKey.shadow.normalBias=.005;key(4.35,4.98,3,[4.3,.4,4.9],false,'Hallway soffit fill');
- // Retained shower/small bathroom hardware uses local chrome response; do not
- // alter the shared metal used by the frozen rooms or the original door group.
- for(const o of scene.children)if(o.isMesh&&o.material===metal&&o.position.x>4.99&&o.position.z>4.44)o.material=bathChrome;
- const reflectionMaterials=new Set([tileDark,tileLight,tileFloor,porcelain,bathChrome,named['Bathroom niche tiled back face'].material,named['Bathroom wall-mounted sink'].material]);named.toilet.traverse(o=>{if(o.isMesh)reflectionMaterials.add(o.material)});
- return {named,mirrors,lights,charcoal,porcelain,reflectionMaterials,updateNight(n){frosted.emissiveIntensity=n?.15:.25;windowFill.intensity=n?1.0:3.2;}};
+ // Keep the pre-Round 4 bathroom environment and hardware response.
+ return {named,mirrors,lights,charcoal,porcelain,reflectionMaterials:new Set(),updateNight(n){frosted.emissiveIntensity=n?.15:.25;windowFill.intensity=n?1.0:1.8;}};
 }

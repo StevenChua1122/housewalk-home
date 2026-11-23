@@ -1,0 +1,229 @@
+{
+  "artifactConsistency": "PASS",
+  "baselineCommit": "f2b838dde3e317fa408eb86654330c10d7ad3e9d",
+  "sourceInputs": {
+    "v4/webgl.js": "f1485c85cb96ac81c3c85411c01ec5b08de25696f20e0c8864fbea8a442c6674",
+    "v4/refined-materials.js": "ff96dd5e021a302e08e6ea19647fd877b924e62d507be23ed1b245ae99e9da2c",
+    "v4/room-details.js": "f1b1ed3fd9be3cb91e4dff214ff114ea7512c405242abb0af64662a683349837",
+    "v4/layout.js": "43fb791b6c91003bb050b6058be700b890cde3fb0c961f86bc62b93b3609bad7",
+    "v4/assets/materials/cabinet-weave.jpg": "453be4efa389eb67e9ca669f9f0ffc5fbfe80bc260599ab2508dd03bb3ee11df",
+    "v4/assets/materials/door-ash.jpg": "21bded7387c8ba00dcf0fcc1fd9b665a8a8d58db866f9d7b4d8ba13e23d1342a",
+    "v4/assets/materials/fabric-color.jpg": "9b103236b23fa7657c9b179b248e50f42c8de65465f6c0ffd864beae9d668cad",
+    "v4/assets/materials/fabric-normal.webp": "387fecc66dedfcd100d361141d601da999aba6c150b57271635c4ebb1e1b7a83",
+    "v4/assets/materials/oak-albedo.jpg": "a7a48932b981f9d578520f9c96b582366f24752e42e87f3de371106ec683ff1b",
+    "v4/assets/materials/oak-normal.webp": "d4bced46187f4ab0f6534d0509c7e74333b38fd0089a8f6ae068d6e904c0776b",
+    "v4/assets/materials/oak-roughness.jpg": "31a84248a771b35400583359c5a6090941bc0b9aabb08d633dbd1207fec5a66d",
+    "v4/assets/materials/plaster-color.jpg": "240d748b641fed312a4a4081ead853017a7e0fcd03252de6345653da43f3c3be",
+    "v4/assets/materials/plaster-normal.webp": "2ba64e85c980279f7962776b90532341f7e6b138b44bb8423a9c5a9d33dff24b",
+    "v4/assets/materials/refined-cabinet-color.jpg": "db99ddb0329c7d9c68a38c432bf1857efdfc6b4ac1747310e8dc354573b66bfb",
+    "v4/assets/materials/refined-cabinet-normal.webp": "c337cb377b4a9e8a0dc38981cf37a33d027944e2607e4136e67a6acc2d6768ca",
+    "v4/assets/materials/refined-cabinet-roughness.jpg": "3e913e88c57a68395c6d294ef33444e63cb5158f0c22a1b050d62390000317de",
+    "v4/assets/materials/refined-plush-color.jpg": "c0c479f8024f4f037413235f09030a1c7f282a67d9f4f09654f84486b4317095",
+    "v4/assets/materials/refined-plush-normal.webp": "8b98f182d7b9e8d30765d83d23dd55133053ee752d41eebbcbfc6690fda61249",
+    "v4/assets/materials/refined-plush-roughness.jpg": "871e5780b5a1af742fb84b911c16f6fb2b759a79ccb440a6a8a2173d2e6cf25d",
+    "v4/assets/materials/refined-steel-normal.webp": "1771251db5fccd76a6ed3d463385c5c75733c0d24f8fcbfe294bbe1c88c1a20c",
+    "v4/assets/materials/refined-steel-roughness.jpg": "7d72dfe315dfeaba398496dd287cb9f23675979759d44c402777b095dabb508a",
+    "v4/assets/materials/refined-stone-color.jpg": "270fad4efada372fc06be758af737ac2a7adc4ce9a387e21309eefe3ea371666",
+    "v4/assets/materials/refined-stone-normal.webp": "c75e18387ad397b254ec8425f8831d94d65090217781d056479f6a714968768f",
+    "v4/assets/materials/refined-stone-roughness.jpg": "428d18444ee717af5a93b52557f442e79d5e20dfae11592cec250d5ac3695625",
+    "v4/assets/materials/refined-tile-color.jpg": "23d3dc87089333fe8f9139fb034aacc4034af12e3d68b56ac2730444d8e24552",
+    "v4/assets/materials/refined-tile-normal.webp": "b380582b572ca90b15d91748bccb55589e6b6a91f57b0bba1803bfceff715de5",
+    "v4/assets/materials/refined-tile-roughness.jpg": "bbe60fcfc1f3bbbf9ff1e4a6367513856cec0cf9527a76c9872da85fc8279dc2",
+    "v4/assets/materials/refined-weave-color.jpg": "c29735af58523e948e6e4ebd72ced2932357c39724077946e0a8b901a8b9d2be",
+    "v4/assets/materials/refined-weave-normal.webp": "dd79d4471ea75bc229e918fc011a70bc1958859abf8f19595ece12613ba87f8c",
+    "v4/assets/materials/refined-weave-roughness.jpg": "c5dd49662e40404f063238d74e2af62e0bf07196271788e84b233d59eab4cd9b",
+    "v4/assets/models/bathroom-door-mop.glb": "2622acbc2ee0b8213591ff92ae798ea01ab4e75c33a9fdbc336159f79af60abc",
+    "v4/assets/models/bedroom-soft.glb": "bd75071e752fc1d92e683ca74079e4564b89ac0b61bb473bd3dbf0795e32c58f",
+    "v4/assets/models/curtains-draped.glb": "9843f74dfb76230243348791c30ff42dde67a1322c66144b672946582db1c07c",
+    "v4/assets/models/curtains-refined.glb": "a1208d18716909c31cbcac4c6e5574e7c070adf8b1b9a6a6b78a0ccfe0c31223",
+    "v4/assets/models/final-room-props.glb": "03849e236c013579165aa96a9424ca55dd4f124a8d7361390e3a1582ceb80582",
+    "v4/assets/models/hallway-refined.glb": "e4620f3f6e5612a3cb4ddb5d6ba11a20aa54d11aca20519ab8963db50fedc137",
+    "v4/assets/models/kitchen-refined.glb": "c7641b935ccd1ac39a69a2b464a3c2a94191252bc3e07342dce60ae655c7acb1",
+    "v4/assets/models/sofa-refined.glb": "41c0ec75c58dd00a346b07d49ea07edfe5dd85648b94f9f83874c7caa0ed9503",
+    "v4/assets/models/sofa-tailored.glb": "daae7bdd4d27c8740c300f6e14ecc9911fbc91ab5ee686c5eaa99e4f9bcfd0c8"
+  },
+  "cameraScriptSha256": "df8c1b286b5d636e98d4cf26b51d2cadc2114be9d43856ee2c7c3e6c2f322ab3",
+  "images": [
+    {
+      "file": "desktop-hallway.png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "sha256": "55c5eef1fbf98d8fff6875cf895b6706b8e835ebbf401e2e7b8a2c27cf754ef6",
+      "bytes": 831847
+    },
+    {
+      "file": "mobile-hallway.png",
+      "pixels": [
+        390,
+        844
+      ],
+      "sha256": "7a9966a2dd2e700b19e666027c907d8a15527852e91b064fc55aee95ca516e39",
+      "bytes": 218457
+    },
+    {
+      "file": "desktop-kitchen.png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "sha256": "5511f188c664eb8afa449152226d306fd15daf3b2b510a31108d9bc418493256",
+      "bytes": 866515
+    },
+    {
+      "file": "mobile-kitchen.png",
+      "pixels": [
+        390,
+        844
+      ],
+      "sha256": "23db0ac6a323b5c4463d19d7bfed24e85f040f5395010226bcc31b5ebb67ca88",
+      "bytes": 230019
+    },
+    {
+      "file": "desktop-bathroom-first.png",
+      "pixels": [
+        768,
+        1024
+      ],
+      "sha256": "49d8858ba0b903b8d1d138667d09044ce399ab46bb96b5349cba591556497078",
+      "bytes": 396668
+    },
+    {
+      "file": "mobile-bathroom-first.png",
+      "pixels": [
+        390,
+        844
+      ],
+      "sha256": "4795fb8db1c054262f3f7af04bf2f095af4367d56b5cc33c4ebf41ca997a7c7e",
+      "bytes": 213823
+    },
+    {
+      "file": "desktop-bathroom-shower.png",
+      "pixels": [
+        768,
+        1024
+      ],
+      "sha256": "5ee17c37cd573ea353e4e34ad6dc3095a7282c30225868b6265c6a2214f319c0",
+      "bytes": 512606
+    },
+    {
+      "file": "mobile-bathroom-shower.png",
+      "pixels": [
+        390,
+        844
+      ],
+      "sha256": "746cda099a2094735c6334cde016812c4458b34024966e16fc55e54dfa87c849",
+      "bytes": 237220
+    },
+    {
+      "file": "desktop-bathroom-closed.png",
+      "pixels": [
+        1086,
+        1448
+      ],
+      "sha256": "24a6b25774535ec511de9f06d4aa7367bb2950f42de640d1fe4a40699dd284a8",
+      "bytes": 885319
+    },
+    {
+      "file": "mobile-bathroom-closed.png",
+      "pixels": [
+        390,
+        844
+      ],
+      "sha256": "2d91a222be9c7cc5a2ab2f42dc4244e3edb480af91280771b54cd07428331c09",
+      "bytes": 239429
+    },
+    {
+      "file": "desktop-niche-close-up.png",
+      "pixels": [
+        1200,
+        1400
+      ],
+      "sha256": "6d32c3c540821e6f3a60e6089bc7c2d6477a3beec37914a0861b65fc7d34c0c4",
+      "bytes": 785628
+    },
+    {
+      "file": "desktop-niche-oblique.png",
+      "pixels": [
+        1200,
+        1200
+      ],
+      "sha256": "2d80192a177aee106253ea96efa83f1e7dda888b1b8bcb7d0739a2d76c17ed03",
+      "bytes": 705212
+    },
+    {
+      "file": "inspection-kitchen-tap-filter-cloth.png",
+      "pixels": [
+        1400,
+        1100
+      ],
+      "sha256": "4c3b493450d8e1a92f36d64c365f0074ebe69f44079554bfbbaf95e668a158da",
+      "bytes": 872738
+    },
+    {
+      "file": "inspection-kitchen-cloth-top.png",
+      "pixels": [
+        1200,
+        1100
+      ],
+      "sha256": "d93f9173377f2c8232b0ca662c6a8aa11d4d1473637fb256ef058df335e144fb",
+      "bytes": 839590
+    },
+    {
+      "file": "inspection-zone-a-plush.png",
+      "pixels": [
+        1400,
+        1100
+      ],
+      "sha256": "a4263190b250a12afa1fedffc39a972fd11c8009573d6ec4d889c45683802978",
+      "bytes": 803482
+    },
+    {
+      "file": "inspection-shelf-frames-ornaments.png",
+      "pixels": [
+        1200,
+        1400
+      ],
+      "sha256": "21642ab414211f27a1aab403375e179f42a04cf53ad520625c5969699d53f5a4",
+      "bytes": 579474
+    },
+    {
+      "file": "inspection-console-trolley.png",
+      "pixels": [
+        1200,
+        1400
+      ],
+      "sha256": "1685f649c96ebc90f59ea8ba6690eb46099c537427ad2e48195570db1bda3757",
+      "bytes": 1176598
+    },
+    {
+      "file": "inspection-bathroom-floor-accessories.png",
+      "pixels": [
+        1200,
+        1100
+      ],
+      "sha256": "80ea6a6570892a36f42d43cbc95de63cd4dfd4776b4887f7ffd96c1b981c278a",
+      "bytes": 743038
+    }
+  ],
+  "ownerVisualApproval": false,
+  "knownContactFailures": {
+    "filterUnsupportedSamples": 15,
+    "restoredTapFrameEdgeCrossings": 94,
+    "otherCountertopSupport": [
+      {
+        "object": "utensil crock",
+        "actualFootprintSamples": 65,
+        "unsupportedSamples": 27
+      },
+      {
+        "object": "green soap bottle",
+        "actualFootprintSamples": 49,
+        "unsupportedSamples": 49
+      }
+    ]
+  },
+  "method": "Actual connected WebGL geometry. Native PNGs, fixed primary/inspection poses. HTML HUD/tint hidden only; render scheduling pauses after completed frames for lossless GPU readback. No scene background substitutions.",
+  "privateReferences": "Outside repository; personal frame images not added."
+}

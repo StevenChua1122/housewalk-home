@@ -20,11 +20,12 @@ export function refinedMaterials(tex){
   if(n.includes('cabinet laminate')||n.includes('cabinet lacquer')||n.includes('white enamel'))m.side=THREE.FrontSide;
   m.vertexColors=old.vertexColors;
   m.emissive.copy(old.emissive);m.emissiveIntensity=old.emissiveIntensity||1;
-  if(n.includes('textile')){const f=n.includes('plush')||n.includes('doll')?plush:weave;m.map=f.map;m.normalMap=f.normal;m.normalScale.set(n.includes('plush')?.17:.10,n.includes('plush')?.17:.10);m.roughnessMap=f.rough;m.roughness=n.includes('plush')?.98:.92;m.sheen=n.includes('plush')?.85:.48;m.sheenColor.copy(m.color);m.sheenRoughness=.82;m.envMapIntensity=.38;if(n.includes('drying textile')){m.normalScale.set(.18,.18);m.sheen=.35;}}
+  if(room==='bathroom'&&n.includes('textile')){m.map=weave.map;m.normalMap=weave.normal;m.normalScale.set(.09,.09);m.roughnessMap=weave.rough;m.roughness=1;m.sheen=.42;m.sheenColor.copy(m.color);m.sheenRoughness=.92;m.envMapIntensity=.28;}
+  else if(n.includes('textile')){const f=n.includes('plush')||n.includes('doll')?plush:weave;m.map=f.map;m.normalMap=f.normal;m.normalScale.set(n.includes('plush')?.17:.10,n.includes('plush')?.17:.10);m.roughnessMap=f.rough;m.roughness=n.includes('plush')?.98:.92;m.sheen=n.includes('plush')?.85:.48;m.sheenColor.copy(m.color);m.sheenRoughness=.82;m.envMapIntensity=.38;if(n.includes('drying textile')){m.normalScale.set(.18,.18);m.sheen=.35;}}
   else if(n.includes('cabinet laminate')){m.map=cabinet.map;m.normalMap=cabinet.normal;m.normalScale.set(.065,.065);m.roughnessMap=cabinet.rough;m.roughness=.72;m.envMapIntensity=.80;}
   else if(n.includes('timber')){m.map=oak;m.normalMap=oakN;m.normalScale.set(.10,.10);m.roughness=.48;m.envMapIntensity=.65;}
   else if(n.includes('stone countertop')){m.map=stone.map;m.normalMap=stone.normal;m.normalScale.set(.055,.055);m.roughnessMap=stone.rough;m.roughness=.50;m.clearcoat=.12;m.clearcoatRoughness=.30;}
-  else if(n.includes('brushed')||n.includes('stainless')||n.includes('chrome')){m.envMapIntensity=1.85;if(!n.includes('polished')){m.normalMap=steel.normal;m.normalScale.set(.012,.045);m.roughnessMap=steel.rough;m.roughness=.29;}}
+  else if(n.includes('brushed')||n.includes('stainless')||n.includes('chrome')){m.envMapIntensity=1.85;if(!n.includes('polished')){m.normalMap=steel.normal;m.normalScale.set(.012,.045);m.roughnessMap=steel.rough;m.roughness=room==='bathroom'?.42:.29;}}
   else if(n.includes('clear acrylic')){m.roughness=.15;m.clearcoat=1;m.clearcoatRoughness=.12;m.envMapIntensity=1.0;}
   else if(n.includes('smoked glass')){m.color.set('#263236');m.roughness=.10;m.metalness=.08;m.clearcoat=1;m.clearcoatRoughness=.08;m.envMapIntensity=1.5;}
   else if(n.includes('porcelain')){m.roughness=.20;m.clearcoat=.18;m.clearcoatRoughness=.18;m.envMapIntensity=.85;}
@@ -34,6 +35,6 @@ export function refinedMaterials(tex){
   if(n.includes('fixture lens')){m.emissive.set('#ffe5c5');m.emissiveIntensity=nightState?1.15:.75;emissives.push(m);}
   cache.set(key,m);register(m,room);return m;
  }
- function register(m,room,geometryAO=true){if(!byRoom.has(room))byRoom.set(room,new Set());byRoom.get(room).add(m);m.userData.housewalkGeometryAO=geometryAO&&!!m.vertexColors;m.userData.housewalkBaseEnvironment=m.envMapIntensity;}
+ function register(m,room,geometryAO=true){if(room==='bathroom')return;if(!byRoom.has(room))byRoom.set(room,new Set());byRoom.get(room).add(m);m.userData.housewalkGeometryAO=geometryAO&&!!m.vertexColors;m.userData.housewalkBaseEnvironment=m.envMapIntensity;}
  return {material,registerMaterial:(m,r)=>register(m,r,false),setEnvironment(room,t){for(const m of byRoom.get(room)||[]){m.envMap=t;m.envMapIntensity=m.userData.housewalkBaseEnvironment*(t ? .38 : 1);m.needsUpdate=true;}},apply(g){g.traverse(o=>{if(o.isMesh&&o.material){let p=o,room='living';while(p){if(p.name.startsWith('Kitchen')){room='kitchen';break;}if(p.name.startsWith('Bathroom')){room='bathroom';break;}p=p.parent;}o.material=material(o.material,room);o.castShadow=!o.material.transparent;o.receiveShadow=true;}});},updateNight(n){nightState=!!n;for(const m of emissives)m.emissiveIntensity=nightState?1.15:.75;}};
 }

@@ -1,0 +1,234 @@
+{
+  "status": "PARTIAL: source charcoal confirmed; pale rendered band remains a visual FAIL",
+  "method": "Read-only +Z rays on the actual fixed front return, in a proposal browser whose only geometry override is the separate kitchen filter asset. Bathroom geometry/materials equal the main branch.",
+  "firstFrontFaceSamples": [
+    {
+      "sampleY": 1.5,
+      "hits": [
+        {
+          "point": [
+            6.105,
+            1.5,
+            6.0879998207092285
+          ],
+          "name": "",
+          "material": "",
+          "color": "68645d",
+          "roughness": 0.72,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.5334980192685345,
+            0.8080316061858519
+          ]
+        },
+        {
+          "point": [
+            6.105,
+            1.5,
+            6.099999904632568
+          ],
+          "name": "",
+          "material": "",
+          "color": "68645d",
+          "roughness": 0.72,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.6502144865576377,
+            0.05911908451303685
+          ]
+        },
+        {
+          "point": [
+            6.105,
+            1.5,
+            6.952000141143799
+          ],
+          "name": "",
+          "material": "",
+          "color": "ded8cf",
+          "roughness": 0.8,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.19866909061796592,
+            0.9371956806510825
+          ]
+        }
+      ]
+    },
+    {
+      "sampleY": 1.8,
+      "hits": [
+        {
+          "point": [
+            6.105,
+            1.8,
+            6.0879998207092285
+          ],
+          "name": "",
+          "material": "",
+          "color": "68645d",
+          "roughness": 0.72,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.5334980192685344,
+            0.9371323184968803
+          ]
+        },
+        {
+          "point": [
+            6.105,
+            1.8,
+            6.099999904632568
+          ],
+          "name": "",
+          "material": "",
+          "color": "68645d",
+          "roughness": 0.72,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.6502144865576376,
+            0.2814119677666949
+          ]
+        },
+        {
+          "point": [
+            6.105,
+            1.8,
+            6.952000141143799
+          ],
+          "name": "",
+          "material": "",
+          "color": "ded8cf",
+          "roughness": 0.8,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.19866909061796595,
+            0.9371954649614906
+          ]
+        }
+      ]
+    },
+    {
+      "sampleY": 2.1,
+      "hits": [
+        {
+          "point": [
+            6.105,
+            2.1,
+            6.0879998207092285
+          ],
+          "name": "",
+          "material": "",
+          "color": "68645d",
+          "roughness": 0.72,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.5334980192685345,
+            0.937132453867436
+          ]
+        },
+        {
+          "point": [
+            6.105,
+            2.1,
+            6.099999904632568
+          ],
+          "name": "",
+          "material": "",
+          "color": "68645d",
+          "roughness": 0.72,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.6502144865576377,
+            0.5037048510203531
+          ]
+        },
+        {
+          "point": [
+            6.105,
+            2.1,
+            6.952000141143799
+          ],
+          "name": "",
+          "material": "",
+          "color": "ded8cf",
+          "roughness": 0.8,
+          "metalness": 0,
+          "vertexColors": false,
+          "map": "http://127.0.0.1:8123/v4/assets/materials/refined-tile-color.jpg",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "uv": [
+            0.19866909061796595,
+            0.9371952492720722
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": "At Y 1.5 / 1.8 / 2.1 m the first front tile remains colour #68645d, roughness 0.72, metalness 0 and normal \u2212Z at Z 6.088. The visible pale band is not caused by assigning the light-tile material to these samples. Exact lighting/shading cause remains unresolved; no tint/fixture/wall correction is applied.",
+  "sourceFiles": {
+    "v4/room-details.js": "f1b1ed3fd9be3cb91e4dff214ff114ea7512c405242abb0af64662a683349837",
+    "v4/refined-materials.js": "ff96dd5e021a302e08e6ea19647fd877b924e62d507be23ed1b245ae99e9da2c",
+    "v4/webgl.js": "f1485c85cb96ac81c3c85411c01ec5b08de25696f20e0c8864fbea8a442c6674"
+  }
+}

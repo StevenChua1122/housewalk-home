@@ -1,0 +1,779 @@
+{
+  "limitation": "Headless Chromium with SwiftShader software GPU. Frame intervals are diagnostic only; no physical desktop, mobile GPU or iPhone performance claim.",
+  "cases": [
+    {
+      "mobile": false,
+      "startupMs": 18583,
+      "invalidVertexColors": [],
+      "stats": {
+        "triangles": 890056,
+        "drawCalls": 211,
+        "shadowMap": true,
+        "ceilingShadows": true,
+        "pbr": true,
+        "mirrors": 3,
+        "sunShadowSize": 3072,
+        "foliageLeaves": 16,
+        "frame": 15
+      },
+      "softwareFrameIntervalsMs": [
+        8.600000001490116,
+        7.600000001490116,
+        10247,
+        5320.5,
+        5278.89999999851,
+        5481.60000000149,
+        5389,
+        10462.5
+      ],
+      "sceneTriangles": 1058064,
+      "geometryCount": 303,
+      "materialCount": 204,
+      "textures": [
+        {
+          "name": "",
+          "url": "oak-albedo.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-normal.webp",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-roughness.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 336,
+            "h": 256
+          },
+          "type": 1016,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 64,
+            "h": 128
+          },
+          "type": 1009,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "url": "refined-steel-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-steel-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "plaster-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "plaster-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "door-ash.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "fabric-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "fabric-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-tile-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-tile-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-tile-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 1,
+            "h": 1
+          },
+          "type": 1009,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "url": "door-ash.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-albedo.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-normal.webp",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-weave-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-weave-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-weave-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 336,
+            "h": 256
+          },
+          "type": 1016,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "url": "refined-stone-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-stone-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-stone-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-cabinet-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-cabinet-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-cabinet-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-plush-color.jpg",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-plush-normal.webp",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-plush-roughness.jpg",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "housewalk-isolated-mug-art",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        }
+      ],
+      "rendererMemory": {
+        "geometries": 302,
+        "textures": 35
+      },
+      "reflectionProbes": {
+        "size": 64,
+        "states": 2,
+        "captures": 0,
+        "totalCaptureMs": 0,
+        "ready": true,
+        "source": "Authoring bake of the same connected geometry; cached day/night specular probes"
+      },
+      "drawBuffer": [
+        900,
+        650
+      ],
+      "renderer": "WebKit WebGL",
+      "afterNightMemory": {
+        "geometries": 302,
+        "textures": 39
+      },
+      "errors": []
+    },
+    {
+      "mobile": true,
+      "startupMs": 22148,
+      "invalidVertexColors": [],
+      "stats": {
+        "triangles": 538004,
+        "drawCalls": 138,
+        "shadowMap": true,
+        "ceilingShadows": true,
+        "pbr": true,
+        "mirrors": 3,
+        "sunShadowSize": 2048,
+        "foliageLeaves": 8,
+        "frame": 19
+      },
+      "softwareFrameIntervalsMs": [
+        6.100000001490116,
+        17.5,
+        3780.5,
+        2666.39999999851,
+        2491.5,
+        2509.60000000149,
+        2785.2999999970198,
+        2632.2000000029802
+      ],
+      "sceneTriangles": 995856,
+      "geometryCount": 303,
+      "materialCount": 204,
+      "textures": [
+        {
+          "name": "",
+          "url": "oak-albedo.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-normal.webp",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-roughness.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 336,
+            "h": 256
+          },
+          "type": 1016,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 64,
+            "h": 128
+          },
+          "type": 1009,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "url": "refined-steel-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-steel-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "plaster-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "plaster-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "door-ash.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "fabric-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "fabric-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-tile-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-tile-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-tile-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 1,
+            "h": 1
+          },
+          "type": 1009,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "url": "door-ash.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-albedo.jpg",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "oak-normal.webp",
+          "size": {
+            "w": 2048,
+            "h": 2048
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-weave-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-weave-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-weave-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "size": {
+            "w": 336,
+            "h": 256
+          },
+          "type": 1016,
+          "mipmaps": false
+        },
+        {
+          "name": "",
+          "url": "refined-stone-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-stone-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-stone-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-cabinet-color.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-cabinet-normal.webp",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-cabinet-roughness.jpg",
+          "size": {
+            "w": 1024,
+            "h": 1024
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-plush-color.jpg",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-plush-normal.webp",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "",
+          "url": "refined-plush-roughness.jpg",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        },
+        {
+          "name": "housewalk-isolated-mug-art",
+          "size": {
+            "w": 512,
+            "h": 512
+          },
+          "type": 1009,
+          "mipmaps": true
+        }
+      ],
+      "rendererMemory": {
+        "geometries": 288,
+        "textures": 31
+      },
+      "reflectionProbes": {
+        "size": 64,
+        "states": 2,
+        "captures": 0,
+        "totalCaptureMs": 0,
+        "ready": true,
+        "source": "Authoring bake of the same connected geometry; cached day/night specular probes"
+      },
+      "drawBuffer": [
+        390,
+        844
+      ],
+      "renderer": "WebKit WebGL",
+      "afterNightMemory": {
+        "geometries": 288,
+        "textures": 35
+      },
+      "errors": []
+    }
+  ]
+}

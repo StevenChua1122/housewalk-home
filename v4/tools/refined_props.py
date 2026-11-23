@@ -175,8 +175,8 @@ def water_purifier():
  tube('Filter own thin drinking-water outlet',[(x,1.187,z),(x+.009,1.222,z),(x+.055,1.228,z-.048),(x+.076,1.200,z-.100)],.004,chrome)
  cyl('Filter small outlet aerator',(x+.076,1.198,z-.100),.005,.009,ivory)
  # White tap diverter is a separate fitting around the existing chrome base.
- cyl('Tap white filter diverter',(3.95,.993,6.845),.020,.034,ivory)
- tube('Filter flexible white inlet hose',[(3.930,1.002,6.845),(3.900,.970,6.89),(3.80,.968,6.88),(3.76,1.040,6.875),(3.74,1.171,6.885)],.0035,ivory)
+ cyl('Tap white filter diverter',(3.95,.993,6.90),.020,.034,ivory)
+ tube('Filter flexible white inlet hose',[(3.930,1.002,6.90),(3.900,.970,6.89),(3.80,.968,6.88),(3.76,1.040,6.875),(3.74,1.171,6.885)],.0035,ivory)
  # Confirmed product lettering follows the canister's actual curved surface.
  printMat=material('Refined JOVEN product print','#686867',.70)
  for text,height,size in [('JOVEN',.977,.011),('JP200',.963,.0065)]:
@@ -347,24 +347,15 @@ def refined_bathroom():
   surface('Moulded open bucket',x,z,[(0,base),(r*.78,base),(r*.82,base+.008),(r,h-.010),(r*1.025,h),((r*1.025)-.006,h+.003),(r-.006,h-.009),(r*.80-.006,base+.025),(0,base+.025)],m,64)
   for side in [-1,1]:soft('Bucket handle pivot',(x+side*r*.97,h-.035,z),(.008,.014,.011),ivory)
   tube('Bucket pivoted white handle',[(x-r,h-.035,z),(x-r*.75,h-.09,z-.06),(x,h-.115,z-.083),(x+r*.75,h-.09,z-.06),(x+r,h-.035,z)],.0045,ivory)
- # Loose flip-flops rest along the white wall outside the unchanged door sweep.
- # Adult-size soles and broad Y bands need more clearance than the old miniatures.
+ # Left/right flip-flop soles follow a foot-shaped outline, with Y straps.
  for i,(x,z) in enumerate([(5.64,4.52),(5.63,4.62)]):
   shoeStart=set(bpy.context.scene.objects);v=[];f=[];N=48
   for y in [.016,.030]:
    for k in range(N):
-    t=k*math.tau/N;rz=.120;rx=.044*(1-.15*math.cos(t));v.append((x+rx*math.sin(t)+(.004 if i else -.004)*math.cos(t),y,z+rz*math.cos(t)))
+    t=k*math.tau/N;rz=.093;rx=.034*(1+.12*math.cos(t));v.append((x+rx*math.sin(t)+(.004 if i else -.004)*math.cos(t),y,z+rz*math.cos(t)))
   for k in range(N):f.append((k,(k+1)%N,(k+1)%N+N,k+N))
   f.extend([tuple(range(N-1,-1,-1)),tuple(range(N,2*N))]);o=mesh('Black left/right slipper sole',v,f,rubber);b=o.modifiers.new('Soft sole edge','BEVEL');b.width=.004;b.segments=3
-  # Broad moulded rubber Y bands rather than the former round cord straps.
-  for side in [-1,1]:
-   vv=[];ff=[];S=12
-   for j in range(S+1):
-    t=j/S;cx=x+side*.040*(1-t);cz=z+.012-.062*t;cy=.035+.029*t+.008*math.sin(t*math.pi);width=.009*(.85+.15*math.sin(t*math.pi))
-    for u in [-1,1]:vv.append((cx+u*width*.84,cy,cz+u*width*side*.54))
-   for j in range(S):a=j*2;ff.append((a,a+2,a+3,a+1))
-   band=mesh('Slipper broad curved rubber strap',vv,ff,rubber);md=band.modifiers.new('Rubber strap thickness','SOLIDIFY');md.thickness=.004;be=band.modifiers.new('Soft strap edges','BEVEL');be.width=.001;be.segments=2
-  cord('Slipper toe post',[(x,.030,z-.050),(x,.064,z-.050)],.0035,black)
+  tube('Slipper Y strap',[(x-.030,.037,z+.006),(x,.060,z-.039),(x+.030,.037,z+.006)],.0055,black);cord('Slipper toe post',[(x,.030,z-.04),(x,.060,z-.039)],.004,black)
   reorient_new(shoeStart,x,z,1.54 if i==0 else 1.62)
  # A real hanging rectangular towel with asymmetric gathered folds and sewn hem.
  v=[];uv=[];f=[];U,V=24,40

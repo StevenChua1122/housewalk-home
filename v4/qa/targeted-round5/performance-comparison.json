@@ -1,0 +1,84 @@
+{
+  "scope": "Same profile script, poses and viewport sizes. Headless Chromium / SwiftShader. Rendered triangle counters include renderer passes; not a physical GPU benchmark.",
+  "physicalIPhone": "UNVERIFIED",
+  "cases": [
+    {
+      "device": "Chromium desktop viewport",
+      "round4": {
+        "drawCalls": 211,
+        "triangles": 930600
+      },
+      "round5": {
+        "drawCalls": 211,
+        "triangles": 890056
+      },
+      "drawCallDelta": 0,
+      "renderedTriangleDelta": -40544,
+      "sceneTrianglesBefore": 1098608,
+      "sceneTrianglesAfter": 1058064,
+      "dayRendererMemoryBefore": {
+        "geometries": 302,
+        "textures": 36
+      },
+      "dayRendererMemoryAfter": {
+        "geometries": 302,
+        "textures": 35
+      },
+      "afterNightMemoryBefore": {
+        "geometries": 302,
+        "textures": 41
+      },
+      "afterNightMemoryAfter": {
+        "geometries": 302,
+        "textures": 39
+      },
+      "startupMsBefore": 28475,
+      "startupMsAfter": 18583,
+      "softwareFrameIntervalMedianMsBefore": 4636.049999999988,
+      "softwareFrameIntervalMedianMs": 5354.75
+    },
+    {
+      "device": "Chromium touch emulation",
+      "round4": {
+        "drawCalls": 138,
+        "triangles": 556060
+      },
+      "round5": {
+        "drawCalls": 138,
+        "triangles": 538004
+      },
+      "drawCallDelta": 0,
+      "renderedTriangleDelta": -18056,
+      "sceneTrianglesBefore": 1015664,
+      "sceneTrianglesAfter": 995856,
+      "dayRendererMemoryBefore": {
+        "geometries": 288,
+        "textures": 31
+      },
+      "dayRendererMemoryAfter": {
+        "geometries": 288,
+        "textures": 31
+      },
+      "afterNightMemoryBefore": {
+        "geometries": 288,
+        "textures": 35
+      },
+      "afterNightMemoryAfter": {
+        "geometries": 288,
+        "textures": 35
+      },
+      "startupMsBefore": 15173,
+      "startupMsAfter": 22148,
+      "softwareFrameIntervalMedianMsBefore": 2263.9500000000116,
+      "softwareFrameIntervalMedianMs": 2570.900000002235
+    }
+  ],
+  "probes": {
+    "filesBefore": 6,
+    "filesAfter": 4,
+    "bytesBefore": 513219,
+    "bytesAfter": 339884,
+    "maxHDRStorageBefore": 4128768,
+    "maxHDRStorageAfter": 2752512
+  }
+}
